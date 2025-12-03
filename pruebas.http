@@ -1,0 +1,27 @@
+POST http://localhost:3000/api/v1/generate
+Content-Type: application/json
+
+{
+  "knowledgeBase": "(Buscar tablets mas vendidas, sobre todo en argentina)",
+
+  "ticketContext": {
+    "title": "Validar FM en tablet similar a MOBILE",
+    "description": "Al ser desafiado por facematching detectar si el dispositivo es una tablet y que tenga el mismo funcionamiento que un celular. Es decir, en lugar de mostrarte el QR, te abra un nuevo tab para el desafío y poder utilizar la cámara de la tablet. Actualmente al ser desafiado por FM habiendo ingresado a Web OFB desde un celular, en lugar de mostrarte el QR, te abre una nueva pestaña en el navegador con la pantalla intermedio, al finalizar el desafió se cierra la pestaña automaticamente. Para una Tablet debería funcionar en forma similar. Se evitan como tablets habilitadas iPad e IPad Pro que no son soportadas por SococialNet",
+    "acceptanceCriteria": [
+      "Se debe poder usar una tablet para realizar el facematching similar a un celular.",
+      "Al iniciar el facematching desde una tablet, se debe abrir una nueva pestaña",
+      "La nueva pestaña debe permitir el uso de la cámara de la tablet para el desafío",
+      "Al finalizar el desafío, la pestaña debe cerrarse automáticamente"
+    ],
+    "technicalNotes": "-"
+  },
+
+  "requestedTestCases": [
+   "Probarlo desde Chrome simulando dispositivos.",
+"Probar simulando tablet.",
+"Probar simulando tablet sin camara.",
+"Probar simulando celular.",
+"Regresión",
+"Probar usando desktop.",
+"Probar usando Notebook."]
+}
